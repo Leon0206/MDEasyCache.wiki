@@ -1,6 +1,7 @@
-一、组件简介
+**一、组件简介**
 MDEasyCache是为了实现解决小影App文件缓存的解决方案，它在业务中可以替代原来数据库缓存策略，它可以同时对图片和普通的对象进行缓存，属于一款轻量级、易使用、扩展性好的一款组件，详细wiki地址：https://blog.csdn.net/lizitao/article/details/80765123
-二、接入说明
+
+**二、接入说明**
 1、文件的缓存，方法如下：
 - (void)setObject:(id<NSCoding>)object forKey:(NSString *)key;
 - (void)setObject:(id<NSCoding>)object forKey:(NSString *)key completion:(void(^)(MDEasyCacheConfig *config))completion;
